@@ -1,0 +1,13 @@
+cat > README.md <<'EOF'
+# Git Practical Project
+
+This is my first project using Git.
+
+## Technologies
+- Git
+- GitHub
+- Linux
+
+## Purpose
+Learning version control step by step.
+EOF
