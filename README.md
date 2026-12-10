@@ -11,3 +11,5 @@ This is my first project using Git.
 ## Purpose
 Learning version control step by step.
 EOF
+
+Make this file descriptive for better understanding.
