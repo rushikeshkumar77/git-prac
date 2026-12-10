@@ -13,3 +13,5 @@ Learning version control step by step.
 EOF
 
 Make this file descriptive for better understanding.
+
+Made changes from GitHub now.
